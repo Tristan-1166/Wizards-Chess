@@ -1,4 +1,4 @@
-#!date = 2026-11-30 11:00:51
+#!date = 2026-12-01 18:16:42
 # DNS：quic://dns.alidns.com:853
 # 数量：203
 
@@ -9,7 +9,7 @@
 *.alicdn.com = server:quic://dns.alidns.com:853
 *.aliyun.com = server:quic://dns.alidns.com:853
 *.aliyundrive.com = server:quic://dns.alidns.com:853
-7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe = server:quic://dns.alidns.com:853
+7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe = server:quic://dns.alidns.com:853
 *.sm.cn = server:quic://dns.alidns.com:853
 sm.cn = server:quic://dns.alidns.com:853
 *.tb.cn = server:quic://dns.alidns.com:853
