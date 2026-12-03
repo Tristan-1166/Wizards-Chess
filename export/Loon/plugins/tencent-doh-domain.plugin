@@ -1,6 +1,6 @@
-#!date = 2026-12-03 01:06:10
+#!date = 2026-12-04 05:14:46
 # DNS：https://doh.pub/dns-query
-# 数量：7
+# 数量：8
 
 [Host]
 *.iqiyi.com = server:https://doh.pub/dns-query
@@ -12,3 +12,4 @@
 iqiyi.com = server:https://doh.pub/dns-query
 *.iqiyipic.com = server:https://doh.pub/dns-query
 iqiyipic.com = server:https://doh.pub/dns-query
+*.appsimg.com = server:https://doh.pub/dns-query
